@@ -1,0 +1,8 @@
+{
+  "src": [
+    "pages/Login",
+    "pages/Index",
+    "pages/SudokuStart",
+    "pages/SudokuGame"
+  ]
+}

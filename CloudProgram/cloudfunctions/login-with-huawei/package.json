@@ -1,0 +1,10 @@
+{
+  "name": "quietgrid-login-with-huawei",
+  "version": "1.0.0",
+  "private": true,
+  "main": "handler.js",
+  "dependencies": {
+    "@agconnect/common-server": "1.1.0",
+    "@agconnect/database-server": "1.0.7"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "极简益智游戏"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "数独与极简益智游戏"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "静格-极简数独"
+    },
+    {
+      "name": "network_reason",
+      "value": "用于华为账号授权登录。"
+    }
+  ]
+}

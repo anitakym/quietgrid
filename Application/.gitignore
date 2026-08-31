@@ -1,0 +1,30 @@
+# HarmonyOS / Hvigor generated files
+.hvigor/
+**/build/
+**/oh_modules/
+**/node_modules/
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# DevEco Studio / IntelliJ user state
+.idea/.deveco/
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/shelf/
+
+# Local environment and OS files
+local.properties
+.DS_Store
+
+# Signing material and local secrets
+*.cer
+*.p7b
+*.p12
+*.keystore
+*.jks
+agc-apiclient-*.json
+serverless/**/*.zip
+.env
+.env.*

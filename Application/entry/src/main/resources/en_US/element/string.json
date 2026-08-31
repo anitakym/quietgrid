@@ -1,0 +1,20 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "Minimal puzzle games"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "Sudoku and minimal puzzle games"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "Quiet Grid - Minimal Sudoku"
+    },
+    {
+      "name": "network_reason",
+      "value": "Used for Huawei account authorization."
+    }
+  ]
+}

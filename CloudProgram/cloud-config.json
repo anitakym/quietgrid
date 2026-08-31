@@ -1,0 +1,20 @@
+{
+  "appSelected": {
+    "appId": "6917614164146412817",
+    "appName": "静格-极简数独",
+    "deviceTypes": [
+      {
+        "appAdapters": "5",
+        "deviceType": 4
+      }
+    ],
+    "enableSites": "CN",
+    "installationFree": 0,
+    "packageType": 7,
+    "projectId": "101653523864804270",
+    "projectName": "quietgrid",
+    "siteId": "CN"
+  },
+  "teamId": "30086000711470149",
+  "uid": "30086000711470149"
+}

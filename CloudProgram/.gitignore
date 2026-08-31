@@ -1,0 +1,6 @@
+build/
+node_modules/
+**/node_modules/
+agc-apiclient-*.json
+.env
+.env.*

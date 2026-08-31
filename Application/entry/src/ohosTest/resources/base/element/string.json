@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_test_desc",
+      "value": "ohos test module"
+    },
+    {
+      "name": "TestAbility_desc",
+      "value": "ui test host ability"
+    },
+    {
+      "name": "TestAbility_label",
+      "value": "entry_test"
+    }
+  ]
+}

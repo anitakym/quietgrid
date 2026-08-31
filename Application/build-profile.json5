@@ -1,0 +1,86 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "storeFile": "/Users/yiminkuang/Documents/quietgrid-signing/debug/quietgrid-debug.p12",
+          "storePassword": "0000001A52095671AA74A78FFD78EA6CB84550F8A78CD05ED21567AF5C10EFC197117241AAE1DBD9B046",
+          "keyAlias": "quietgrid_debug_key",
+          "keyPassword": "0000001ACFD1CCF00377909D8830B26280FC907651299594536BED4549E3815A4D2D996745732C83A5A5",
+          "signAlg": "SHA256withECDSA",
+          "profile": "/Users/yiminkuang/Documents/quietgrid-signing/debug/quietgrid-debugDebug.p7b",
+          "certpath": "/Users/yiminkuang/Documents/quietgrid-signing/debug/quietgrid-debug.cer"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "compatibleSdkVersion": "6.1.1(24)",
+        "targetSdkVersion": "6.1.1(24)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "useNormalizedOHMUrl": true
+          }
+        }
+      },
+      {
+        "name": "test",
+        "signingConfig": "default",
+        "compatibleSdkVersion": "6.1.1(24)",
+        "targetSdkVersion": "6.1.1(24)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "useNormalizedOHMUrl": true
+          }
+        }
+      },
+      {
+        "name": "preproduction",
+        "signingConfig": "default",
+        "compatibleSdkVersion": "6.1.1(24)",
+        "targetSdkVersion": "6.1.1(24)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "useNormalizedOHMUrl": true
+          }
+        }
+      },
+      {
+        "name": "production",
+        "signingConfig": "default",
+        "compatibleSdkVersion": "6.1.1(24)",
+        "targetSdkVersion": "6.1.1(24)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "useNormalizedOHMUrl": true
+          }
+        }
+      },
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default",
+            "test",
+            "preproduction",
+            "production"
+          ]
+        }
+      ]
+    }
+  ]
+}

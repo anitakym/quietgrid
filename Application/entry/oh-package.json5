@@ -1,0 +1,10 @@
+{
+  "license": "ISC",
+  "devDependencies": {
+    "@ohos/hypium": "1.0.25"
+  },
+  "name": "entry",
+  "description": "example description",
+  "version": "1.0.0",
+  "dependencies": {}
+}
